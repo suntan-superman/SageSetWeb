@@ -28,7 +28,11 @@
     "test:reddit-pixel": "node --test scripts/test-reddit-pixel.mjs",
     "verify:reddit-staging-disabled": "node scripts/verify-reddit-staging-disabled.mjs",
     "test:staging-config": "node --test scripts/test-staging-configuration.mjs",
-    "scan:staging-bundle": "node scripts/scan-staging-bundle.mjs"
+    "scan:staging-bundle": "node scripts/scan-staging-bundle.mjs",
+    "test:syncfusion": "playwright test --config=playwright.syncfusion.config.js",
+    "test:syncfusion:smoke": "playwright test --config=playwright.syncfusion.config.js --grep @smoke",
+    "test:syncfusion:report": "playwright show-report playwright-report/syncfusion",
+    "test:syncfusion:production": "playwright test --config=playwright.syncfusion.production.config.js"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
@@ -46,6 +50,7 @@
     "react-router-dom": "^7.18.4"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.1",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.5.1",

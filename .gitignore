@@ -61,3 +61,7 @@ serviceAccountKey.json
 
 # Local Netlify folder
 .netlify
+
+# Playwright Syncfusion regression artifacts
+playwright-report/
+test-results/
