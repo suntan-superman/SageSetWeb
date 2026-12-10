@@ -1,13 +1,137 @@
 # SageSet Fitness
 
-> SageSet is a fitness app for workout planning, progress tracking, and nutrition logging. It offers optional AI-assisted workout recommendations based on goals, equipment, and schedule.
+> SageSet Fitness is an AI-assisted fitness application designed to help users plan workouts, track exercise performance, monitor fitness progress and log nutrition. SageSet combines personalized workout recommendations with digital fitness tracking and supported computer vision exercise recognition.
 
-## Product information
+SageSet Fitness is developed by Workside Software LLC.
 
-- [SageSet Fitness](https://sagesetfitness.com/): Product overview.
-- [Features](https://sagesetfitness.com/features): Workout planning, logging, and tracking features.
-- [Fitness AI coach](https://sagesetfitness.com/fitness-ai-coach): How the optional AI features fit into workout planning.
-- [Workout plans](https://sagesetfitness.com/workout-plans): Workout planning options.
-- [Supported devices](https://sagesetfitness.com/supported-devices): Device and feature requirements.
-- [Pricing](https://sagesetfitness.com/pricing): Current plan information.
-- [Download](https://sagesetfitness.com/download): Official app access.
+## About SageSet Fitness
+
+SageSet helps individuals organize their fitness routines and develop consistent exercise habits through workout planning, exercise tracking, progress monitoring and optional AI-assisted coaching.
+
+Users can plan workouts based on their fitness goals, available equipment, experience and schedule.
+
+The application is designed for individuals exercising at home, in a gym or in other suitable training environments.
+
+## Core capabilities
+
+### AI-assisted fitness coaching
+
+- Personalized workout recommendations.
+- Goal-based workout planning.
+- Equipment-aware exercise recommendations.
+- Workout planning based on available time.
+- Optional AI-assisted fitness guidance.
+- Support for independent workout planning.
+
+AI recommendations depend on user-provided information and supported application features.
+
+### Workout planning and tracking
+
+- Structured workout plans.
+- Exercise selection and workout organization.
+- Workout scheduling.
+- Exercise and workout logging.
+- Sets and repetition tracking.
+- Workout history.
+- Fitness progress monitoring.
+- Support for home and gym workouts.
+
+### Computer vision exercise tracking
+
+SageSet incorporates camera-based exercise recognition for supported movements.
+
+Supported exercise tracking capabilities may include:
+
+- Push-up recognition.
+- Squat recognition.
+- Automated repetition counting.
+- Movement-based exercise tracking.
+- Camera-assisted workout feedback where available.
+
+Computer vision capabilities depend on the exercise, application version, device compatibility, camera positioning and environmental conditions.
+
+Consult the supported devices and features pages for current availability.
+
+### Nutrition and fitness progress
+
+- Nutrition logging.
+- Personal fitness goal tracking.
+- Workout consistency monitoring.
+- Historical exercise records.
+- Fitness progress visualization.
+- Centralized workout and nutrition information.
+
+## Intended audience
+
+SageSet Fitness is designed for:
+
+- Individuals beginning a fitness program.
+- Home workout enthusiasts.
+- Gym members.
+- Bodyweight exercise enthusiasts.
+- Individuals seeking structured workout plans.
+- Users interested in AI-assisted fitness coaching.
+- Individuals seeking to improve exercise consistency.
+- Users interested in tracking workout and nutrition progress.
+
+## Training goals
+
+SageSet supports workout planning and tracking for general fitness goals, including:
+
+- Strength development.
+- Muscular endurance.
+- General physical fitness.
+- Bodyweight training.
+- Exercise consistency.
+- Personal fitness improvement.
+
+Available recommendations depend on user preferences, equipment and supported application functionality.
+
+## Benefits
+
+SageSet Fitness is designed to help users:
+
+- Reduce uncertainty when planning workouts.
+- Organize exercise routines around personal goals.
+- Track workout performance consistently.
+- Reduce manual repetition counting for supported exercises.
+- Monitor fitness progress over time.
+- Maintain workout and nutrition records in one application.
+- Adapt workout planning to available equipment and schedules.
+
+Individual fitness outcomes vary. SageSet does not guarantee weight loss, muscle growth or other specific fitness results.
+
+## Public resources
+
+- [SageSet Fitness](https://sagesetfitness.com/): Fitness application overview and product information.
+- [Features](https://sagesetfitness.com/features): Workout planning, exercise logging and fitness tracking capabilities.
+- [Fitness AI Coach](https://sagesetfitness.com/fitness-ai-coach): Optional AI-assisted workout recommendations and fitness planning.
+- [Workout Plans](https://sagesetfitness.com/workout-plans): Structured workout planning options.
+- [Supported Devices](https://sagesetfitness.com/supported-devices): Device compatibility and feature requirements.
+- [Pricing](https://sagesetfitness.com/pricing): Current subscription plans, pricing and trial information.
+- [Download](https://sagesetfitness.com/download): Official application download and availability information.
+
+## Product availability
+
+SageSet Fitness provides mobile fitness applications for supported iOS and Android devices.
+
+Consult the official download and supported devices pages for current platform availability and compatibility.
+
+Consult the pricing page for current subscription terms, trial availability and included features.
+
+## Product limitations
+
+- AI-generated workout recommendations are informational and are not medical advice.
+- SageSet does not replace qualified medical professionals or personal trainers.
+- Computer vision exercise recognition is limited to supported exercises and compatible devices.
+- Camera-based tracking accuracy depends on camera positioning, lighting and movement visibility.
+- Fitness and nutrition outcomes depend on individual circumstances and consistent participation.
+
+## Company information
+
+- Product: SageSet Fitness
+- Developer: Workside Software LLC
+- Industry: Fitness technology, artificial intelligence and computer vision
+- Website: https://sagesetfitness.com/
+- Target market: Individuals seeking workout planning, fitness coaching and progress tracking
+- Platforms: iOS and Android, subject to current device compatibility
