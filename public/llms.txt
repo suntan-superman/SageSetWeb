@@ -1,0 +1,13 @@
+# SageSet Fitness
+
+> SageSet is a fitness app for workout planning, progress tracking, and nutrition logging. It offers optional AI-assisted workout recommendations based on goals, equipment, and schedule.
+
+## Product information
+
+- [SageSet Fitness](https://sagesetfitness.com/): Product overview.
+- [Features](https://sagesetfitness.com/features): Workout planning, logging, and tracking features.
+- [Fitness AI coach](https://sagesetfitness.com/fitness-ai-coach): How the optional AI features fit into workout planning.
+- [Workout plans](https://sagesetfitness.com/workout-plans): Workout planning options.
+- [Supported devices](https://sagesetfitness.com/supported-devices): Device and feature requirements.
+- [Pricing](https://sagesetfitness.com/pricing): Current plan information.
+- [Download](https://sagesetfitness.com/download): Official app access.
