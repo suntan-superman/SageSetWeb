@@ -69,6 +69,9 @@ export default function Layout({ children }) {
             <a href="https://worksidesoftware.com/" className="font-medium text-gray-700 hover:text-sage-700">{COPYRIGHT_NOTICE}</a>
           </div>
           <div className="flex items-center gap-6">
+            <NavLink to="/blog" className="hover:text-sage-700 transition-colors">
+              Fitness guides
+            </NavLink>
             <NavLink to={isSignedIn ? '/dashboard/billing' : '/pricing'} className="hover:text-sage-700 transition-colors">
               Pricing
             </NavLink>

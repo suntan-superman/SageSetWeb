@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { runtimeEnvironment } from '../config/runtimeEnvironment.js';
 import { blogPosts, getBlogPost } from '../data/blogPosts.js';
+import { blogStructuredData } from '../data/blogSeo.js';
 import { faqEntries } from '../data/faqEntries.js';
 
 const ORIGIN = 'https://sagesetfitness.com';
@@ -30,7 +31,7 @@ const pages = {
   '/contact': ['Contact SageSet Support', 'Contact the SageSet team for help with the fitness app, your account, or billing.'],
   '/blog': ['SageSet Blog | Workout and Nutrition Guidance', 'Practical articles on workout planning, nutrition logging, and building a routine that fits your schedule and equipment.'],
 };
-blogPosts.forEach((post) => { pages[`/blog/${post.slug}`] = [`${post.title} | SageSet Blog`, post.description]; });
+blogPosts.forEach((post) => { pages[`/blog/${post.slug}`] = [post.seoTitle || `${post.title} | SageSet Blog`, post.description]; });
 
 const organizationNode = { '@type': 'Organization', '@id': `${ORIGIN}/#organization`, name: 'SageSet Fitness', url: ORIGIN };
 
@@ -56,17 +57,7 @@ function blogPostSchema(pathname) {
   const slug = pathname.startsWith('/blog/') ? pathname.slice('/blog/'.length) : null;
   const post = slug && getBlogPost(slug);
   if (!post) return null;
-  return [{
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: post.title,
-    description: post.description,
-    datePublished: post.publishedAt,
-    dateModified: post.publishedAt,
-    author: { '@type': 'Organization', name: 'SageSet Fitness' },
-    publisher: { '@id': `${ORIGIN}/#organization` },
-    mainEntityOfPage: `${ORIGIN}/blog/${post.slug}`,
-  }];
+  return blogStructuredData(post);
 }
 
 const privatePath = (path) => /^(\/(admin|dashboard|login|signup|auth|verify-email|verify-sms|complete-profile|concept|billing|account)(\/|$))/.test(path)
@@ -94,7 +85,14 @@ export default function SeoMetadata() {
     setMeta('property', 'og:title', title, 'property');
     setMeta('property', 'og:description', description, 'property');
     setMeta('property', 'og:url', canonical, 'property');
+    const post = pathname.startsWith('/blog/') ? getBlogPost(pathname.slice('/blog/'.length)) : null;
+    setMeta('property', 'og:type', post ? 'article' : 'website', 'property');
+    setMeta('property', 'og:image', post?.image ? `${ORIGIN}${post.image}` : `${ORIGIN}/app-icon-1024.png`, 'property');
+    setMeta('property', 'og:image:alt', post?.imageAlt || 'SageSet Fitness', 'property');
     setMeta('name', 'twitter:card', 'summary_large_image');
+    setMeta('name', 'twitter:title', title);
+    setMeta('name', 'twitter:description', description);
+    setMeta('name', 'twitter:image', post?.image ? `${ORIGIN}${post.image}` : `${ORIGIN}/app-icon-1024.png`);
     let link = document.head.querySelector('link[rel="canonical"]');
     if (!link) {
       link = document.createElement('link');

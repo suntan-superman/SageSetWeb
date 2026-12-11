@@ -2,8 +2,10 @@
 // Written per docs/branding/Future_Marketing_Content_Framework.md guardrails:
 // no guaranteed outcomes, no medical claims, nutrition estimates stay approximate,
 // and AI recommendations are always described as user-approved, not automatic.
+import { beginnerHomeWorkoutPost } from './beginnerHomeWorkoutPost.js';
 
 export const blogPosts = [
+  beginnerHomeWorkoutPost,
   {
     slug: 'build-a-workout-plan-that-sticks',
     title: 'How to Build a Workout Plan That Actually Sticks',
