@@ -566,9 +566,13 @@ function WorkoutsPanel({ dashboard, loading, onReload }) {
                 selectedDate={selectedDate}
                 currentView="Month"
                 views={['Month', 'Week', 'Day', 'Agenda']}
-                readonly
+                allowDragAndDrop={false}
+                allowResizing={false}
                 eventSettings={{
                   dataSource: events,
+                  allowAdding: false,
+                  allowEditing: false,
+                  allowDeleting: false,
                   fields: {
                     id: 'Id',
                     subject: 'Subject',
