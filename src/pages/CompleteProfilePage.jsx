@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { DevicePhoneMobileIcon, UserCircleIcon } from '@heroicons/react/24/outline';
 import { useAuth } from '../context/AuthContext.jsx';
+import { trackGoogleAnalyticsEvent } from '../services/googleAnalytics.js';
 
 export default function CompleteProfilePage() {
   const { user, userData, completeProfileSetup, logout } = useAuth();
@@ -47,6 +48,7 @@ export default function CompleteProfilePage() {
         phone: normalizePhoneForSubmit(form.phone),
         smsOptIn: form.smsOptIn,
       });
+      await trackGoogleAnalyticsEvent('onboarding_complete', { method: 'web_profile' });
       navigate('/verify-sms');
     } catch (err) {
       setError(err?.message || 'Unable to finish account setup.');

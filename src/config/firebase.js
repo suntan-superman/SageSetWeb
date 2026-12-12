@@ -13,7 +13,8 @@ const firebaseConfig = runtimeEnvironment.isStaging ? runtimeEnvironment.firebas
   projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || import.meta.env.VITE_LEGACY_FIREBASE_PROJECT_ID,
   storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || import.meta.env.VITE_LEGACY_FIREBASE_STORAGE_BUCKET,
   messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || import.meta.env.VITE_LEGACY_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID || import.meta.env.VITE_LEGACY_FIREBASE_APP_ID
+  appId: import.meta.env.VITE_FIREBASE_APP_ID || import.meta.env.VITE_LEGACY_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID || 'G-9X8QEM7GV1'
 };
 
 const app = initializeApp(firebaseConfig);

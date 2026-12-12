@@ -31,6 +31,7 @@ import { flushWorksideEvents, trackWorksideEvent } from './services/worksideAnal
 import { useEffect, useState } from 'react';
 import ConsentPreferences from './components/ConsentPreferences.jsx';
 import { CONSENT_CHANGED_EVENT } from './services/consentPreferences.js';
+import { trackGooglePageView } from './services/googleAnalytics.js';
 import { runtimeEnvironment } from './config/runtimeEnvironment.js';
 
 // Protected route component for admin pages
@@ -104,6 +105,7 @@ function PixelRouteTracker() {
     trackPageView();
     const eventName = location.pathname === '/pricing' ? 'pricing_view' : 'landing_page_view';
     void trackWorksideEvent(eventName, { route: location.pathname });
+    void trackGooglePageView(location.pathname);
     void flushWorksideEvents();
   }, [location.pathname, location.search, consentRevision]);
 

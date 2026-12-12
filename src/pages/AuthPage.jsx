@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { EyeIcon, EyeSlashIcon } from '@heroicons/react/24/outline';
 import { trackEvent, trackMetaEvent } from '../services/metaPixel';
 import { flushWorksideEvents, trackWorksideEvent } from '../services/worksideAnalytics.js';
+import { trackGoogleAnalyticsEvent } from '../services/googleAnalytics.js';
 import { useAuth } from '../context/AuthContext.jsx';
 
 export default function AuthPage({ mode = 'login' }) {
@@ -76,12 +77,14 @@ export default function AuthPage({ mode = 'login' }) {
         trackEvent('Lead', { content_name: 'web_signup_submit', content_category: 'signup' });
         await signup(form);
         trackEvent('CompleteRegistration', { method: 'email' });
+        await trackGoogleAnalyticsEvent('sign_up', { method: 'email' });
         await flushWorksideEvents();
         navigate('/verify-email');
         return;
       } else {
         await login(form.email, form.password);
         await trackWorksideEvent('login_completed', { method: 'email' });
+        await trackGoogleAnalyticsEvent('login', { method: 'email' });
         await flushWorksideEvents();
       }
       navigate('/dashboard');
@@ -115,6 +118,7 @@ export default function AuthPage({ mode = 'login' }) {
     try {
       const result = await signInWithApple();
       trackEvent(isSignup ? 'CompleteRegistration' : 'Login', { method: 'apple' });
+      await trackGoogleAnalyticsEvent(isSignup ? 'sign_up' : 'login', { method: 'apple' });
       if (!isSignup) await trackWorksideEvent('login_completed', { method: 'apple' });
       await flushWorksideEvents();
       navigate('/dashboard');
