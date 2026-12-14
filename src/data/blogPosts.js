@@ -4,7 +4,10 @@
 // and AI recommendations are always described as user-approved, not automatic.
 import { beginnerHomeWorkoutPost } from './beginnerHomeWorkoutPost.js';
 
+import { workoutFrequencyPost } from './workoutFrequencyPost.js';
+
 export const blogPosts = [
+  workoutFrequencyPost,
   beginnerHomeWorkoutPost,
   {
     slug: 'build-a-workout-plan-that-sticks',
