@@ -75,7 +75,8 @@ function setMeta(attribute, key, content, value = 'name') {
 }
 
 export default function SeoMetadata() {
-  const { pathname } = useLocation();
+  const { pathname: requestedPath } = useLocation();
+  const pathname = requestedPath.replace(/\/+$/, '') || '/';
   useEffect(() => {
     const [title, description] = pages[pathname] || ['SageSet Fitness', 'Plan workouts, track fitness progress, and build a routine that fits your life with SageSet.'];
     const canonical = `${ORIGIN}${pathname === '/' ? '/' : pathname.replace(/\/$/, '')}`;
