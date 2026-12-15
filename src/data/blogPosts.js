@@ -6,7 +6,10 @@ import { beginnerHomeWorkoutPost } from './beginnerHomeWorkoutPost.js';
 
 import { workoutFrequencyPost } from './workoutFrequencyPost.js';
 
+import { consistentHomeWorkoutPost } from './consistentHomeWorkoutPost.js';
+
 export const blogPosts = [
+  consistentHomeWorkoutPost,
   workoutFrequencyPost,
   beginnerHomeWorkoutPost,
   {
