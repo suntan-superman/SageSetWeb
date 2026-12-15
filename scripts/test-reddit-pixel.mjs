@@ -52,6 +52,13 @@ test('granted consent initializes once and supports a public PageVisit without P
   assert.doesNotMatch(serialized, /email|phone|firebase|stripe|injury|workout/i);
 });
 
+test('canonical trailing-slash marketing paths remain approved', () => {
+  const state = browser('/faq/');
+  assert.equal(isApprovedRedditPixelPath('/faq/'), true);
+  assert.equal(trackRedditPageVisit({ pathname: '/faq/', consent: granted, config: enabled, conversionId: 'page:faq' }).sent, true);
+  assert.equal(state.inserted.length, 1);
+});
+
 test('consent withdrawal stops subsequent PageVisit and SignUp delivery', () => {
   browser('/pricing');
   assert.equal(trackRedditPageVisit({ pathname: '/pricing', consent: granted, config: enabled, conversionId: 'page:before' }).sent, true);

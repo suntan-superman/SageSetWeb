@@ -94,7 +94,7 @@ export default function HomePage() {
             </div>
           </div>
           <a
-            href="/ar-squats"
+            href="/ar-squats/"
             className="group mx-auto block w-full max-w-[420px] overflow-hidden rounded-[2rem] border border-sage-300/20 bg-black shadow-2xl shadow-sage-900/50"
             aria-label="Learn more about SageSet AR Squats"
           >

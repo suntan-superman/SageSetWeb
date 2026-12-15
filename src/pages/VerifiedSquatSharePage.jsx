@@ -66,7 +66,7 @@ export default function VerifiedSquatSharePage() {
           <div className="text-5xl">⌛</div>
           <h1 className="mt-5 text-3xl font-bold">This invitation is no longer available.</h1>
           <p className="mt-4 text-gray-300">It may have expired, been revoked, or the verified-sharing pilot may be paused.</p>
-          <a href="/ar-squats" className="mt-7 inline-flex rounded-xl bg-emerald-500 px-6 py-3 font-bold text-emerald-950">See AR Squats</a>
+          <a href="/ar-squats/" className="mt-7 inline-flex rounded-xl bg-emerald-500 px-6 py-3 font-bold text-emerald-950">See AR Squats</a>
         </div>
       </section>
     );
@@ -105,7 +105,7 @@ export default function VerifiedSquatSharePage() {
           >
             Get SageSet
           </a>
-          <a href="/ar-squats" className="mt-5 inline-block text-sm font-semibold text-emerald-300 hover:text-emerald-200">Learn how AR Squats work →</a>
+          <a href="/ar-squats/" className="mt-5 inline-block text-sm font-semibold text-emerald-300 hover:text-emerald-200">Learn how AR Squats work →</a>
         </div>
       </div>
     </section>

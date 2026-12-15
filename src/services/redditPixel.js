@@ -15,6 +15,11 @@ const PUBLIC_MARKETING_PATHS = new Set([
 let initializedPixelId = '';
 let lastPageView = '';
 
+const normalizePublicPathname = (pathname) => {
+  const path = String(pathname || '/').split(/[?#]/, 1)[0] || '/';
+  return path === '/' ? '/' : path.replace(/\/+$/, '');
+};
+
 function configuration(value) {
   return value || runtimeEnvironment.reddit || { enabled: false, pixelId: '', testMode: false };
 }
@@ -24,7 +29,7 @@ function allowedConsent(consent) {
 }
 
 export function isApprovedRedditPixelPath(pathname = globalThis.window?.location?.pathname || '') {
-  return PUBLIC_MARKETING_PATHS.has(pathname);
+  return PUBLIC_MARKETING_PATHS.has(normalizePublicPathname(pathname));
 }
 
 export function isRedditPixelEnabled(value) {
@@ -79,7 +84,7 @@ export function initRedditPixel({ consent, pathname, config } = {}) {
 }
 
 export function trackRedditPageVisit({ consent, pathname, search, config, conversionId } = {}) {
-  const path = pathname ?? globalThis.window?.location?.pathname ?? '';
+  const path = normalizePublicPathname(pathname ?? globalThis.window?.location?.pathname ?? '');
   const query = search ?? globalThis.window?.location?.search ?? '';
   if (!isApprovedRedditPixelPath(path)) return { sent: false, reason: 'route_not_approved' };
   const init = initRedditPixel({ consent, pathname: path, config });

@@ -1,7 +1,7 @@
 const ORIGIN = 'https://sagesetfitness.com';
 
 export function blogStructuredData(post) {
-  const url = `${ORIGIN}/blog/${post.slug}`;
+  const url = `${ORIGIN}/blog/${post.slug}/`;
   return [
     {
       '@context': 'https://schema.org', '@type': 'Article', headline: post.title,
@@ -15,7 +15,7 @@ export function blogStructuredData(post) {
     {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
-        { '@type': 'ListItem', position: 2, name: 'Fitness guides', item: `${ORIGIN}/blog` },
+        { '@type': 'ListItem', position: 2, name: 'Fitness guides', item: `${ORIGIN}/blog/` },
         { '@type': 'ListItem', position: 3, name: post.title, item: url },
       ],
     },

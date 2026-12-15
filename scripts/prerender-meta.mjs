@@ -25,7 +25,7 @@ function setTag(html, pattern, tag) {
 }
 
 function render(route, [title, description]) {
-  const canonical = route === '/' ? `${ORIGIN}/` : `${ORIGIN}${route}`;
+  const canonical = route === '/' ? `${ORIGIN}/` : `${ORIGIN}${route}/`;
   const post = route.startsWith('/blog/') ? blogPosts.find((item) => route === `/blog/${item.slug}`) : null;
   let html = base;
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);

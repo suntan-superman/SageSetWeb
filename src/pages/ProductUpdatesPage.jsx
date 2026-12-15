@@ -51,7 +51,7 @@ export default function ProductUpdatesPage() {
                 Download for iPhone
               </a>
               <Link
-                to="/ar-squats"
+                to="/ar-squats/"
                 className="rounded-xl border border-white/20 px-7 py-3 text-center font-semibold text-white hover:border-sage-300 hover:text-sage-200"
               >
                 See AR Squats in action
@@ -59,7 +59,7 @@ export default function ProductUpdatesPage() {
             </div>
           </div>
           <Link
-            to="/ar-squats"
+            to="/ar-squats/"
             className="mx-auto block w-full max-w-[330px] overflow-hidden rounded-2xl border border-sage-300/20 bg-black"
             aria-label="Watch the AR Squats launch video"
           >

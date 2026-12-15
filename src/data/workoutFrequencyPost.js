@@ -80,7 +80,7 @@ export const workoutFrequencyPost = {
       links: [
         {
           label: "Four-week beginner home workout plan",
-          href: "/blog/4-week-beginner-home-workout-plan"
+          href: "/blog/4-week-beginner-home-workout-plan/"
         }
       ]
     },

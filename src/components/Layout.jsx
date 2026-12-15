@@ -20,14 +20,14 @@ export default function Layout({ children }) {
         { to: '/dashboard/nutrition', label: 'Nutrition' },
         { to: '/dashboard/billing', label: 'Billing' },
         { to: '/dashboard/account', label: 'Account' },
-        { to: '/upcoming', label: "What's new" },
+        { to: '/upcoming/', label: "What's new" },
       ]
     : [
-        { to: '/features', label: 'Features' },
-        { to: '/nutrition', label: 'Nutrition' },
-        { to: '/pricing', label: 'Pricing' },
-        { to: '/upcoming', label: "What's new" },
-        { to: '/download', label: 'Download' },
+        { to: '/features/', label: 'Features' },
+        { to: '/nutrition/', label: 'Nutrition' },
+        { to: '/pricing/', label: 'Pricing' },
+        { to: '/upcoming/', label: "What's new" },
+        { to: '/download/', label: 'Download' },
         { to: '/login', label: 'Sign in' },
       ];
 
@@ -69,19 +69,19 @@ export default function Layout({ children }) {
             <a href="https://worksidesoftware.com/" className="font-medium text-gray-700 hover:text-sage-700">{COPYRIGHT_NOTICE}</a>
           </div>
           <div className="flex items-center gap-6">
-            <NavLink to="/blog" className="hover:text-sage-700 transition-colors">
+            <NavLink to="/blog/" className="hover:text-sage-700 transition-colors">
               Fitness guides
             </NavLink>
-            <NavLink to={isSignedIn ? '/dashboard/billing' : '/pricing'} className="hover:text-sage-700 transition-colors">
+            <NavLink to={isSignedIn ? '/dashboard/billing' : '/pricing/'} className="hover:text-sage-700 transition-colors">
               Pricing
             </NavLink>
-            <NavLink to="/privacy" className="hover:text-sage-700 transition-colors">
+            <NavLink to="/privacy/" className="hover:text-sage-700 transition-colors">
               Privacy
             </NavLink>
-            <NavLink to="/terms" className="hover:text-sage-700 transition-colors">
+            <NavLink to="/terms/" className="hover:text-sage-700 transition-colors">
               Terms
             </NavLink>
-            <NavLink to="/support" className="hover:text-sage-700 transition-colors">
+            <NavLink to="/support/" className="hover:text-sage-700 transition-colors">
               Support
             </NavLink>
           </div>

@@ -95,13 +95,13 @@ export default function SupportPage() {
           </h3>
           <div className="mt-4 flex gap-6">
             <Link
-              to="/privacy"
+              to="/privacy/"
               className="text-sage-700 hover:text-sage-800 font-medium"
             >
               Privacy Policy
             </Link>
             <Link
-              to="/terms"
+              to="/terms/"
               className="text-sage-700 hover:text-sage-800 font-medium"
             >
               Terms of Service

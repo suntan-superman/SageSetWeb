@@ -142,7 +142,7 @@ export default function ProductEvolutionSection({ compact = false }) {
 
         {compact ? (
           <a
-            href="/upcoming"
+            href="/upcoming/"
             className="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-300 hover:text-emerald-200"
           >
             See what SageSet is building

@@ -103,7 +103,8 @@ function PixelRouteTracker() {
 
   useEffect(() => {
     trackPageView();
-    const eventName = location.pathname === '/pricing' ? 'pricing_view' : 'landing_page_view';
+    const normalizedPath = location.pathname.replace(/\/+$/, '') || '/';
+    const eventName = normalizedPath === '/pricing' ? 'pricing_view' : 'landing_page_view';
     void trackWorksideEvent(eventName, { route: location.pathname });
     void trackGooglePageView(location.pathname);
     void flushWorksideEvents();

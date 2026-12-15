@@ -25,6 +25,7 @@
     "test:puppeteer": "node ./scripts/verify-release.js --only routes",
     "test:meta": "node ./scripts/verify-release.js --only meta",
     "test:attribution": "node --test scripts/test-attribution-consent.mjs",
+    "test:seo-canonicals": "npm run build && node scripts/verify-seo-canonicals.mjs",
     "test:reddit-pixel": "node --test scripts/test-reddit-pixel.mjs",
     "verify:reddit-staging-disabled": "node scripts/verify-reddit-staging-disabled.mjs",
     "test:staging-config": "node --test scripts/test-staging-configuration.mjs",

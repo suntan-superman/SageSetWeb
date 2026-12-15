@@ -33,7 +33,7 @@ const pages = {
 };
 blogPosts.forEach((post) => { pages[`/blog/${post.slug}`] = [post.seoTitle || `${post.title} | SageSet Blog`, post.description]; });
 
-const organizationNode = { '@type': 'Organization', '@id': `${ORIGIN}/#organization`, name: 'SageSet Fitness', url: ORIGIN };
+const organizationNode = { '@type': 'Organization', '@id': `${ORIGIN}/#organization`, name: 'SageSet Fitness', url: `${ORIGIN}/` };
 
 const mobileApplicationSchema = {
   '@context': 'https://schema.org',
@@ -50,7 +50,7 @@ const schemaByPath = {
   '/download': () => [mobileApplicationSchema],
   '/pricing': () => [mobileApplicationSchema],
   '/faq': () => [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqEntries.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
-  '/blog': () => [{ '@context': 'https://schema.org', '@type': 'Blog', name: 'SageSet Blog', url: `${ORIGIN}/blog`, publisher: { '@id': `${ORIGIN}/#organization` } }],
+  '/blog': () => [{ '@context': 'https://schema.org', '@type': 'Blog', name: 'SageSet Blog', url: `${ORIGIN}/blog/`, publisher: { '@id': `${ORIGIN}/#organization` } }],
 };
 
 function blogPostSchema(pathname) {
@@ -79,7 +79,7 @@ export default function SeoMetadata() {
   const pathname = requestedPath.replace(/\/+$/, '') || '/';
   useEffect(() => {
     const [title, description] = pages[pathname] || ['SageSet Fitness', 'Plan workouts, track fitness progress, and build a routine that fits your life with SageSet.'];
-    const canonical = `${ORIGIN}${pathname === '/' ? '/' : pathname.replace(/\/$/, '')}`;
+    const canonical = pathname === '/' ? `${ORIGIN}/` : `${ORIGIN}${pathname}/`;
     document.title = title;
     setMeta('name', 'description', description);
     setMeta('name', 'robots', runtimeEnvironment.isStaging || privatePath(pathname) ? 'noindex, nofollow' : 'index, follow');

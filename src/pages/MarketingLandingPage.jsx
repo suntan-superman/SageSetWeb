@@ -186,7 +186,7 @@ export default function MarketingLandingPage({ path = '/' }) {
                 </a>
               )}
               <a
-                href="/pricing"
+                href="/pricing/"
                 className="inline-flex items-center justify-center rounded-lg border border-white/20 px-6 py-3 text-base font-semibold text-white transition-colors hover:border-sage-300 hover:text-sage-200"
               >
                 See pricing
