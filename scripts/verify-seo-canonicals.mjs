@@ -9,6 +9,7 @@ const routes = [
   '/blog/how-many-days-a-week-should-you-work-out/',
   '/blog/4-week-beginner-home-workout-plan/',
   '/blog/track-macros-without-obsessing/',
+  '/blog/how-many-push-ups-per-day/',
   '/faq/',
 ];
 
