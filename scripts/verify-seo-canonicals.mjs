@@ -10,6 +10,7 @@ const routes = [
   '/blog/4-week-beginner-home-workout-plan/',
   '/blog/track-macros-without-obsessing/',
   '/blog/how-many-push-ups-per-day/',
+  '/blog/progress-from-10-to-50-push-ups/',
   '/faq/',
 ];
 

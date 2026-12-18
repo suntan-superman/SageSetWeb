@@ -10,7 +10,10 @@ import { consistentHomeWorkoutPost } from './consistentHomeWorkoutPost.js';
 
 import { pushUpsPerDayPost } from './pushUpsPerDayPost.js';
 
+import { pushUpEndurancePost } from './pushUpEndurancePost.js';
+
 export const blogPosts = [
+  pushUpEndurancePost,
   pushUpsPerDayPost,
   consistentHomeWorkoutPost,
   workoutFrequencyPost,
