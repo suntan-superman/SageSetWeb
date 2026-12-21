@@ -12,7 +12,10 @@ import { pushUpsPerDayPost } from './pushUpsPerDayPost.js';
 
 import { pushUpEndurancePost } from './pushUpEndurancePost.js';
 
+import { progressiveHomeSquatPost } from './progressiveHomeSquatPost.js';
+
 export const blogPosts = [
+  progressiveHomeSquatPost,
   pushUpEndurancePost,
   pushUpsPerDayPost,
   consistentHomeWorkoutPost,

@@ -11,6 +11,7 @@ const routes = [
   '/blog/track-macros-without-obsessing/',
   '/blog/how-many-push-ups-per-day/',
   '/blog/progress-from-10-to-50-push-ups/',
+  '/blog/progressive-squat-workout-at-home/',
   '/faq/',
 ];
 
