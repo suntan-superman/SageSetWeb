@@ -13,6 +13,7 @@ const routes = [
   '/blog/progress-from-10-to-50-push-ups/',
   '/blog/progressive-squat-workout-at-home/',
   '/blog/track-workout-progress-without-scale/',
+  '/blog/stay-consistent-with-workouts-during-holidays/',
   '/faq/',
 ];
 

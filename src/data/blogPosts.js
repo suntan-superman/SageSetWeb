@@ -16,7 +16,10 @@ import { progressiveHomeSquatPost } from './progressiveHomeSquatPost.js';
 
 import { workoutProgressWithoutScalePost } from './workoutProgressWithoutScalePost.js';
 
+import { holidayWorkoutConsistencyPost } from './holidayWorkoutConsistencyPost.js';
+
 export const blogPosts = [
+  holidayWorkoutConsistencyPost,
   workoutProgressWithoutScalePost,
   progressiveHomeSquatPost,
   pushUpEndurancePost,
